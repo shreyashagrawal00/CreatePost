@@ -1,0 +1,4 @@
+[build]
+  base = "09media"
+  publish = "dist"
+  command = "npm run build"
